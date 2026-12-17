@@ -20,4 +20,16 @@ Claude Code용 개인 스킬입니다.
 
 ### 설치
 
-이 저장소를 `~/.claude/skills/senior-dev`에 clone합니다. Windows에서는 `%USERPROFILE%\.claude\skills\senior-dev`입니다.
+Windows (PowerShell):
+
+```powershell
+git clone https://github.com/kkimniu/senior-dev.git "$env:USERPROFILE\.claude\skills\senior-dev"
+```
+
+macOS / Linux:
+
+```bash
+git clone https://github.com/kkimniu/senior-dev.git ~/.claude/skills/senior-dev
+```
+
+설치 후 `/senior-dev`가 보이지 않으면 Claude Code를 다시 시작합니다.
