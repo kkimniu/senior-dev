@@ -1,0 +1,23 @@
+# senior-dev
+
+Claude Code용 개인 스킬입니다.
+
+## 설명
+
+10년 차 시니어 소프트웨어 개발자처럼 프로젝트 파악, 요구사항 분석, 구현 계획, 프론트엔드·백엔드 개발, 버그 근본 원인 해결, 테스트, 결과 보고까지 수행합니다.
+
+### 사용 명령어
+
+```
+/senior-dev <작업 내용>
+```
+
+예시:
+
+```
+/senior-dev 로그인 실패 버그 고쳐줘
+```
+
+### 설치
+
+이 저장소를 `~/.claude/skills/senior-dev`에 clone합니다. Windows에서는 `%USERPROFILE%\.claude\skills\senior-dev`입니다.
