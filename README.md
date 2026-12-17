@@ -20,6 +20,21 @@ Claude Code용 개인 스킬입니다.
 
 ### 설치
 
+#### 플러그인 마켓플레이스
+
+Claude Code 안에서 실행합니다.
+
+```
+/plugin marketplace add kkimniu/senior-dev
+/plugin install senior-dev@kkimniu-skills
+```
+
+플러그인으로 설치하면 명령어는 `/senior-dev:senior-dev`입니다. 업데이트는 `/plugin marketplace update kkimniu-skills`로 합니다.
+
+#### git clone
+
+아래 방법으로 설치하면 명령어는 `/senior-dev`입니다.
+
 Windows (PowerShell):
 
 ```powershell
